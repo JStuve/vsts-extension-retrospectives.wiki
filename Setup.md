@@ -1,4 +1,7 @@
-### Setup
+### Frontend Setup
+
+Run: `npm run dev`
+
 Additional information for configuring your setup environments
 
 [Azure Devops Url](https://dev.azure.com/jstuve-dev/)
