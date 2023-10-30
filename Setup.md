@@ -1,6 +1,6 @@
 ### Frontend Setup
 
-Run: `npm run dev`
+Run: `npm run start:dev`
 
 Additional information for configuring your setup environments
 
