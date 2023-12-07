@@ -7,6 +7,16 @@ Additional information for configuring your setup environments
 [Azure Devops Url](https://dev.azure.com/jstuve-dev/)
 
 ```
+manifest.json
+{
+...
+"baseUri: "https://localhost:3000"
+...
+}
+```
+
+
+```
 webpack.config
 {
 ...
