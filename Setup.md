@@ -21,6 +21,7 @@ webpack.config
 {
 ...
     devtool: 'inline-source-map',
+    entry: `${APP_DIR}/index.tsx`,
     devServer: {
       https: true,
       port: 3000,
